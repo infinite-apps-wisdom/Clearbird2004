@@ -1,0 +1,13 @@
+Double-click Index.htm to open web as an off-line web book.
+Make a link to your computer's Desk top by right-clicking Index page and choose Send to....Desk top. Then rename the icon on the desktop by right-clicking it and calling it 'Clearbird8x'
+
+-----------------------------------------------------
+
+Duplicative Posting
+You can set up the zip file for download on another website with our permission.
+
+If you want to post it as a web you need to delete the Search function as it is in JavaScript and would require a download of 3 MB to open online (it had to be in JavaScript so it will work off-line).
+
+Simply delete the files 'Webdata.js' and 'Searchfunc.js' before uploading it. They are located in the main-folder, next to Index and a couple of other files. You should also edit (not delete)'search.html' as to not contain a Search box as it is disabled.
+
+DO NOT DELETE 'FrameSearch.html' nor 'search.html'. They are an important part of the web navigation even when the Search function is disabled.

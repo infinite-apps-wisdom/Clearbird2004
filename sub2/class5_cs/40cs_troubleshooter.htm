@@ -1,0 +1,838 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>CS - Trouble Shooter for C/Ses: Pinpoints what is wrong with a case and how to fix it.</title>
+<style fprolloverstyle>A:hover {color: #CC0066; font-weight: bold}
+</style>
+</head>
+
+<body bgcolor="#FFFFEC" link="#000080" vlink="#000080">
+
+
+
+<div align="center">
+  <center>
+  <table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#FFDB48">
+    <tr>
+      <td width="100%">
+        <p align="center"><b><font color="#000080" face="Arial" size="2"><u>Appendix:</u>
+        </font></b><font face="Arial" size="2" color="#000080">[<a href="../../index.htm" target="_top">Home</a>] [<a href="../../FrameSearch.html" target="_top">Index/Search</a>]
+        [<a href="40cs_troubleshooter.htm" target="_top">No frame</a>]&nbsp;[<a href="../../appendix_a/99gloss_frame.htm" target="_top">Tech
+        terms</a>] [<a href="../../appendix_a/scales.htm">Scales</a>]
+[<a href="../appendix/00axiom2.htm">Axioms</a>] [<a href="../../appendix_a/prcs_index.htm#Drills">Drills</a>]
+        [<a href="../../appendix_a/ethics.htm">Ethics</a>]</font></td>
+    </tr>
+    <tr>
+      <td width="100%">
+        <p align="center"><font face="Arial" size="2" color="#000080">&nbsp; [<a href="../../appendix_a/checksheet_index.htm">Checksheets</a>]&nbsp;
+        [<a href="../../appendix_a/prcs_index.htm">Processes</a>]
+[<a href="../../appendix_a/c_lists.htm">Prep. lists</a>] [<a href="../appendix/04cs_glossary.htm#C/S course.">C/S
+terms</a>] [C/S tool]
+        [<a href="../appendix/58grade_chart.htm">Grades</a>]&nbsp;[<a href="../appendix/cramm.htm">Cramm</a>]
+        [<a href="../appendix/points.htm">Points</a>] [<a href="../appendix/00ktw.htm">KTW</a>]</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+
+
+
+  <table border="0" cellpadding="2" width="100%" bgcolor="#DFFFDF">
+    <tr>
+      <td width="6%">
+        <p align="center"><a href="../../sub1/class0/part1/sitemap.htm" target="_top"><font face="Abadi MT Condensed Light"><img border="0" src="../../sub3/nav_main.gif" width="27" height="27"></font></a></td>
+      <td width="94%">
+        <p align="center"><font size="3"><font color="#0000FF" face="Abadi MT Condensed Light">|<a href="44fes_summary.htm">Bottom Up FES</a>|<a href="41fes_xgr.htm">FES
+        Exp. Gr.</a>|<a href="43fes_engr.htm">FES Engrams</a>|<a href="42fesfprd.htm">FES
+        FPRD</a>|<a href="../class4pro/14int_table.htm">Int Table</a>|<a href="41tool_xgr.htm">Trouble
+        Shoot Exp. Gr.</a>|<a href="../../sub1/class0/part2/24admin.htm">Admin</a>|</font></font></td>
+    </tr>
+  </table>
+
+<p align="center">
+<font color="#0000FF">
+<b><u><font size="6">
+<br><font face="Ottawa">Trouble Shooter Tool for C/Ses</font></font></u></b></font><p align="center"><font color="#0000FF" face="Ottawa"><b>Based on</b></font>
+<font color="#0000FF" face="Ottawa"><b>FES Summary for Bottom Up FESes</b></font><p align="center">&nbsp;
+<p align="left"><b><font color="#0000FF" face="Abadi MT Condensed Light">This is the regular FES Summary List.
+We have added references and comments under the different points as to make it
+easy to use as reference and Trouble Shooter.&nbsp;</font></b><p align="left"><b><font color="#0000FF" face="Abadi MT Condensed Light">Once an FES and this summary list is filled in on a
+case you can directly use it in Programming of Cases.</font></b>
+<p>
+<font face="Abadi MT Condensed Light">
+<font color="#0000FF">
+<br>The purpose of the FES Summary is to provide the C/S with a
+list of key items he needs to know to properly program a case. It is done when a
+Bottom Up FES is called for. The Full FES is done or the existing one taken forward to PT. The FES Summary is
+then filled out by the FESer and it is stapled
+to the top of the completed FES. Whenever a new FES is done or updated, the
+summary is also redone or updated.
+<br>&nbsp;
+<br>Items on the summary which are important to handle and should
+be brought to the attention of the C/S are marked or circled in red. The dates
+when actions were completed or repaired would be filled in on the summary form
+as well. The C/S can then easily refer to the FES or Folder Summary to get the
+exact report with details as needed.
+<br>
+(Staple to top of completed FES.)
+<br>&nbsp;&nbsp;
+<br><font size="2">PC NAME DATE _______________
+<br>&nbsp;
+<br>TOTAL NUMBER OF
+FOLDERS?________________________________________
+<br>&nbsp;
+<br>ANY FOLDERS MISSING?
+<br>&nbsp;
+<br>CURRENT CASE LEVEL?</font>
+<br>&nbsp;
+<br><b><u>SECURITY DATA</u></b></font><font color="#800000"><br>
+(The following cases are &quot;Illegal Pc's&quot; in Church of Scn, meaning illegal to audit under CoS policies):</font>
+<font color="#0000FF">
+<br>&nbsp;
+<br><font size="2">PSYCHIATRIC OR INSTITUTIONAL HISTORY?
+<br>&nbsp;
+<br>EVIDENCE OF ELECTRIC SHOCK, INSULIN OR ANY OTHER SORT OF
+SHOCK THERAPY?
+<br>&nbsp;
+<br>BRAIN SURGERY OF ANY KIND?
+<br>&nbsp;
+<br>TERMINALLY ILL?
+<br>&nbsp;
+<br>CRIMINAL HISTORY?
+<br>&nbsp;
+<br>ANY INDICATIONS PERSON MIGHT BE A PLANT (SPY)?
+<br>&nbsp;
+<br>SUICIDE ATTEMPTS, SUICIDE THREATS OR EVIDENCE OF PC HAVING
+SERIOUSLY CONTEMPLATED SUICIDE?
+<br>&nbsp;
+<br>EVIDENCE THAT PERSON IS PTS TYPE III&nbsp; OR IS MENTALLY RETARDED OR IS A LUNATIC&nbsp;
+<br>&nbsp;
+<br>IS PC MEMBER OR EX-MEMBER OF OR IN THE FAMILY OF SOMEONE IN
+THE MEDIA, POLICE SPY ORGANIZATIONS, GOVERNMENT SPY ORGANIZATIONS SUCH AS THE
+FBI OR ANY OTHER FEDERAL OR NATIONAL AGENCY IN ANY COUNTRY WHETHER ALREADY KNOWN
+ABOUT BY HCO OR NOT?
+<br>&nbsp;
+<br>&nbsp;UNDER ETHICS INVESTIGATION OR HANDLING?
+<br>&nbsp;
+<br>PAST OR PRESENT CONNECTIONS TO A SUPPRESSIVE PERSON OR GROUP?
+<br>&nbsp;
+<br>IS THIS PC AN ILLEGAL PC?<br>
+</font></font><font color="#800000">Many of the pc's in the above categories can
+be helped. But it is the highest risk group to take on. Good judgment and common
+sense should be applied in determining whether you feel able to take on a pc or
+not. One question that should be answered positively taking on any pc is: &quot;Do I honestly
+feel I can help this pc?&quot; Don't take on a high risk pc unless experienced
+and absolutely positive you can actually get the pc through the program.<br>
+Also, pc's with all kinds of ties to hostile groups may be fine today, but later
+turn on you.<br>
+</font><font color="#0000FF">Reference for pc Data: <a href="../../sub1/class0/part3/57pc_sheet.htm">Pc
+Info Sheet</a></font><font color="#800000">
+<br>
+</font><font color="#0000FF">
+&nbsp;
+<br><b><u>PTS DATA</u></b>
+<br>ANY EVIDENCE OF A PTS SITUATION?<br>
+<a href="../class4pro/01_ptsdata.htm">Reference: PTS, What is it?</a><br>
+<a href="../class4pro/05pts_phenomena.htm">Reference: PTS Phenomena</a><br>
+<a href="../class4pro/pts_types.htm">Also: PTS Classification</a>
+<br>&nbsp;
+<br>WHAT TYPE?<br>
+<a href="../class4pro/05pts_phenomena.htm">Reference: PTS Phenomena</a><br>
+<a href="../class4pro/pts_types.htm">Also: PTS Classification</a>
+<br>&nbsp;
+<br>PHYSICALLY ILL OR INJURED?<br>
+</font><font color="#800000">Symptom of PTS. Needs PTS Handling<br>
+</font><font color="#0000FF"><a href="../class4pro/01_ptsdata.htm">Reference:
+PTS, What is it? and forward.</a>
+<br>&nbsp;
+<br>ANY ROLLER COASTER OR LOSS OF GAINS?<br>
+</font><font color="#800000">Symptom of PTS. Needs PTS Handling.<br>
+</font><font color="#0000FF"><a href="../class4pro/01_ptsdata.htm">Reference:
+PTS, What is it? and forward.</a>
+<br>&nbsp;
+<br>WAS A <a href="../appendix/03pts_definitions_illu.htm"> PTS BASIC DEFINITIONS</a> EVER DONE? WHEN?<br>
+</font><font color="#800000">Basic PTS education an important step of handling
+PTSness.</font><font color="#0000FF">
+<br>&nbsp;
+<br>HAS THE PC DONE THE PTS/SP COURSE? WHEN?<br>
+</font><font color="#800000">This is a full Course. The PTS Section of ST4 Pro
+covers the basics.<br>
+A full education in these data is used to stabilize a person who is PTS.<br>
+C/S will often order that for a PTS pc. Big parts are contained in the&nbsp;<br>
+books: &quot;Into to Scn Ethics&quot; and &quot;Volunteer Minister's
+Handbook&quot;.</font><font color="#0000FF">
+<br>&nbsp;
+<br>PTS INTERVIEWS OK?<br>
+</font><font color="#800000">Should F/N at end of session and at Exam. No <a href="../appendix/04cs_glossary.htm#BER">BER</a>,
+illness or roller coaster following within few days.</font><font color="#0000FF">
+<br>&nbsp;
+<br>S&amp;Ds OK?<br>
+</font><font color="#800000">This is Listing and Nulling. Part of <a href="../class4pro/07PTS_RD.htm#PAST S&Ds:">PTS
+RD</a> in ST 4 Pro.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ANY SIGN OF WRONG PTS ITEMS?<br>
+</font><font color="#800000">Signs would be: Item found, but pc getting worse.
+BER after L&amp;N. Pc still getting sick.<br>
+References: <a href="../class4pro/ptscl.htm">PTS RD CL,</a></font><font color="#0000FF">
+<br><a href="../class4pro/07PTS_RD.htm#PTS RD ADD">PTS RD, Addition&nbsp;<br>
+</a>
+<br>WAS A <a href="../class4pro/07PTS_RD.htm"> PTS RD</a> DONE? WHEN?
+<br>&nbsp;
+<br>IF SO, WAS IT SUCCESSFUL?<br>
+</font><font color="#800000">EP: A pc who is getting and can keep his case gains and never again
+Roller-Coasters.</font><font color="#0000FF">
+<br>&nbsp;
+<br>WAS A <a href="../class4pro/08supp_pers.htm"> SUPPRESSED PERSON RD</a> DONE? WHEN?
+<br>&nbsp;
+<br>IF SO, WAS IT SUCCESSFUL?<br>
+</font><font color="#800000">EP: &quot;A friendly and unprompted
+origination to or about the pc by the antagonistic terminal.&quot;</font><font color="#0000FF">
+<br>&nbsp;
+<br>IS THE PTS SIT FULLY HANDLED?<br>
+</font><font color="#800000">References: EP (above) and&nbsp; <a href="../class4pro/ptscl.htm">PTS
+RD CL,</a></font><font color="#0000FF">
+<br>&nbsp;
+<br><a href="../class4pro/05pts_phenomena.htm#pretended PTS">PRETENDED PTS?</a> WHAT INDICATORS?
+<br></font><font color="#800000">&nbsp;&quot;A person goofing up can be a pretended PTS. He may display symptoms of a PTS and
+explain away mistakes and goof-ups as a result of 'suppression'. A close
+examination will in many cases reveal, that he is hard at work himself. In other
+words, he is doing things and acts covertly and is trying to cover up his
+overts and withholds as a result of 'his PTS'ness'.&quot;&nbsp;<a href="../class4pro/05pts_phenomena.htm#pretended PTS">(Link,
+Pretended PTS)</a></font><font color="#0000FF">
+<br>&nbsp;
+<br><a href="../class4pro/05pts_phenomena.htm#falsePTS">FALSE PTS?</a> WHAT INDICATORS?
+<br></font><font color="#800000">&quot;False PTSness means the person displays symptoms of being PTS, but it does not
+resolve with PTS tech. In this case a number of other factors should be looked
+into.&nbsp; Not knowing one's duties, basic skills and responsibilities can play
+a role. Ignorance of basics for handling life, such as ARC, the comm cycle, handling a
+confusion, good manners and other things that will cause the environment to come
+down on the pc. It can also be personal Out-ethics, which causes the pc to go
+effect of things and his own mishandled messes in the environment.&quot; (</font><font color="#0000FF"><a href="../class4pro/05pts_phenomena.htm#falsePTS">FALSE
+PTS, Link).</a>
+<br>&nbsp;
+<br>&nbsp;
+<br><b><u>ETHICS DATA</u></b>
+<br>&nbsp;
+<br>DOES PC HAVE A RECURRING OUT-ETHICS SITUATION?<br>
+Best references in ST: <a href="../class4pro/05pts_phenomena.htm#Can You Help">Who Can
+the Auditor Help?</a>, <a href="../class4pro/05pts_phenomena.htm#Ethics">Ethics.</a>
+<br>&nbsp;
+<br><b><u>DRUGS<br>
+</u></b>
+<br>(Note: This is filled out fully regardless of case level of
+pc.)<br>
+References: <a href="../../sub1/class0/part3/57pc_sheet.htm">Pc Info Sheet</a> - <a href="../../sub1/class0/part3/57pc_sheet.htm#DRUGS:">Drugs</a>,
+<a href="../../sub1/class0/part3/57pc_sheet.htm#MEDICINES:">Medicine</a>, <a href="../../sub1/class0/part3/55drug_rd.htm">Recall
+DRD</a>, <a href="15cs_drd.htm">C/Sing</a><a href="15cs_drd.htm"> the DRD</a>.
+<br>&nbsp;
+<br>HAS PC TAKEN DRUGS? (HALLUCINOGENIC, STREET OR MEDICAL)
+<br>&nbsp;
+<br>WHICH?
+<br>&nbsp;
+<br>&nbsp;HAS PC AN ALCOHOL HISTORY?
+<br>&nbsp;
+<br>DOES PC HAVE A HEAVY DRUG OR ALCOHOL HISTORY?
+<br>&nbsp;
+<br>HAS PC SUCCESSFULLY COMPLETED THE <a href="13cleans_rd.htm"> CLEANSING RD</a>? WHEN?<br>
+</font><font color="#800000">
+Reference: C/Sing the <a href="13cleans_rd.htm">Cleansing RD<br>
+</a>
+EP: Freedom from residuals of drugs and
+        other toxins and their restimulative effects</font><font color="#0000FF">
+<br>&nbsp;
+<br>OBJECTIVES? WHAT?<br>
+</font><font color="#800000">
+References: <a href="../../sub1/class1/objectives_theory.htm">Objectives</a>, <a href="14cs_objectives.htm">C/Sing
+</a>
+<a href="14cs_objectives.htm"> Objectives<br>
+</a>
+EP: Oriented and in present time regarding the physical universe.</font><font color="#0000FF">
+<br>&nbsp;
+<br>WHEN?
+<br>&nbsp;
+<br>OBJECTIVE TABLE DONE AND ATTACHED?<br>
+</font><font color="#800000">
+Not available. Look for non Quickie Objectives done with <a href="14cs_objectives.htm">real
+EP's</a>. <a href="../../sub1/class1/objectives_proc.htm">Full battery done</a>.</font><font color="#0000FF">
+<br>&nbsp;
+<br><a href="../../sub1/class0/part3/55drug_rd.htm">RECALL DRD</a> WAS RUN TO FULL EP? WHEN?<br>
+</font><font color="#800000"><i>EP: &quot;Release from harmful effects of drugs medicines
+and alcohol.&quot;<br>
+</i>With a pc set fully up for it, including the Sauna
+handling of drugs and the full battery of Objective processes as described
+above, this is exactly what the pc will achieve. Sometimes this EP comes about as a sudden resurgence in
+the pc towards the end of the steps of the Rundown. You may observe a sudden
+resurgence and pc going from being introverted to extroverted. What has happened
+is a major shift from pc being parked in drug incidents down his track to coming
+into present time.</font> <font color="#800000">The pc may have a big cognition at this point a dial wide
+F/N and VVGI's. If this should happen you can safely end the whole Recall step
+at this point.&nbsp;</font></font></p>
+
+<p><font face="Abadi MT Condensed Light"><font color="#0000FF">ANY DRUG OR ALCOHOL REVERSION? WHEN?<br>
+</font><font color="#800000">Drug Handling (which includes Cleansing RD,
+Objectives and Recall RD) should be FESed. Any new drugs handled with <a href="../../sub1/class0/part3/55drug_rd.htm">Recall
+DRD</a>. Also pc programmed for Engram Drug RD. Ruds Prior to reversion should
+be flown as Repair Action.</font><font color="#0000FF">
+<br>&nbsp;
+<br>DETAILS
+<br>&nbsp;
+<br><b><u>INT DATA</u></b>
+<br>&nbsp;
+<br>ANY SIGNS OF OUT INT?</font><font color="#800000"><br>
+<u>Symptoms of Out-Int:</u> Headaches, odd body aches
+and pains. Effort, Pressures from environment. It can also be unwillingness to
+go into things, down to a physical back-off (claustrophobia). An urge to leave
+can also sometimes be traced back to Out-Int. The main symptom is high TA at
+session start or TA up at Examiner after EP at session end. Not all Out-Int cases suffer from high TA, but all who have high TA after lots of auditing
+should first of all be checked for having been audited past exterior.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ENGRAMS INT RD DONE? WHEN?<br>
+ </font><font color="#800000">
+(Not part of ST)</font><font color="#0000FF">
+<br>&nbsp;
+<br>CORRECTED? WHEN?
+<br>&nbsp;Reference: <a href="../class3/53cs53sf.htm">C/S 53</a>, <a href="../class4pro/12icl.htm">Recall
+Int RD CL.<br>
+</a>
+<br>RECALL INT RD?
+<br>&nbsp;
+<br><a href="../class4pro/14int_table.htm">INT TABLE</a> DONE? INT FES DONE AND ATTACHED?
+<br>&nbsp;
+<br><b><u>LIST DATA (L&amp;N)</u></b>
+<br>&nbsp;
+<br>ANY SIGNS OF OUT-LISTS? WRONG WHYS?<br>
+References: <a href="../class3/07L_N_laws.htm">Laws of L&amp;N</a>, <a href="31csdo_fes.htm#Somatics List Errors">Somatics
+List Errors</a>, <a href="../class3/003bpc.htm#out L/N example">Example of Out
+L&amp;N.</a>, <a href="../class3/06_l_nprimer.htm#About L&N">Other Examples.</a>
+<br>&nbsp;
+<br>GIVE DETAILS:
+<br>&nbsp;&nbsp;
+<br>2WCs THAT ACT LIKE A LIST?<br>
+Reference: <a href="../class3/01twc.htm#Questions Not to">TWC as a Process,
+&quot;Questions Not to Ask&quot;</a>
+<br>&nbsp;
+<br>HAVE LISTS BEEN CULLED, VERIFIED AND CORRECTED?<br>
+Reference: <a href="../class4pro/07PTS_RD.htm#Verify or Correct">PTS RD</a>. </font><font color="#800000">All
+lists from any L&amp;N action are verified/corrected on this step.<br>
+Including Why findings, Service Computations, etc., etc.</font><font color="#0000FF">
+<br>&nbsp;
+<br>WHEN?
+<br>&nbsp;
+<br><b><u>GRADES 0-4</u></b>
+<br>&nbsp;
+<br>HAS PC HAD A COMPLETE BASIC DEF's FOR PCS?<br>
+Reference: <a href="../appendix/04definitions.htm">Basic Definitions for PC's</a>
+<br>&nbsp;
+<br>DOES PC UNDERSTAND WHAT AUDITING IS ALL ABOUT?<br>
+References: <a href="../appendix/04definitions.htm#PC Hat">PC Hat with links</a> (<a href="../appendix/04definitions.htm">Basic
+Def's</a>, <a href="../../sub1/class0/part1/03auditing.htm">What is Auditing?</a>)
+<br>&nbsp;
+<br><b>LIFE REPAIR</b> DONE IF NEEDED? WHEN?
+<br>References: <a href="../class3/02life_repair.htm">Life Repair</a>, <a href="12csliferep.htm">C/Sing</a><a href="12csliferep.htm">
+Life Repair</a><br>
+</font><font color="#800000">EP of Life Repair: &quot;When the pc no longer feels overwhelmed
+by life problems, feels certain he has had gains
+and auditing works for him and he is F/N VGI he should be ready for Major
+Actions and the Grades and you have him attest to Life Repair.&quot;</font></font></p>
+
+<p><font face="Abadi MT Condensed Light"><font color="#0000FF">PC HAS ACHIEVED THE FULL ABILITIES GAINED OF EACH OF THE
+FOLLOWING GRADES: (PER GRADE CHART OF ABILITIES GAINED) FILL IN DATE ATTESTED.<br>
+Reference: <a href="03CS_doing.htm">What the C/S is Doing.</a>
+<br>&nbsp;<b>
+<br>RECALL GRADE: QUAD EXPANDED </b><br>
+</font><font color="#800000">The Abilities gained from Recall Grade are along the
+lines of improved memory, vivid recall. The wins are usually quite spectacular
+and far beyond &quot;Won't get any worse&quot;. But the pc should be willing to
+attest to the below:<br>
+EP per Grade Chart: &quot;Knows he won't get any worse.&quot;</font><font color="#0000FF">
+<br>&nbsp;
+<br><b>GRADE 0: QUAD EXPANDED</b><br>
+EP per Grade Chart: </font><font color="#800000">&quot;Ability to communicate freely to anyone
+        on any subject.&quot;</font><font color="#0000FF">
+<br>&nbsp;
+<br><b>GRADE 1: QUAD EXPANDED</b><br>
+EP per Grade Chart: </font><font color="#800000">&quot;Able to see source of problems and make
+        them vanish.&quot;</font><font color="#0000FF">
+<br>&nbsp;
+<br><b>GRADE 2:</b> <b> QUAD EXPANDED</b><br>
+EP per Grade Chart: </font><font color="#800000">&quot;Relief from hostilities and sufferings
+        of life.&quot;</font><font color="#0000FF">
+<br>&nbsp;
+<br><b>GRADE 3:</b> <b> QUAD EXPANDED</b>
+<br>EP per Grade Chart:&nbsp;</font><font color="#800000">&quot;Free of upsets of the past; ability to
+        confront future.&quot;</font><font color="#0000FF">
+<br><b><br>
+GRADE 4:</b> <b> QUAD EXPANDED</b>
+<br>EP per Grade Chart:&nbsp;</font><font color="#800000">&quot;Moving out of fixed conditions. Ability
+        to do new things.&quot;</font><font color="#0000FF"><br>
+<br>
+ANY EVIDENCE OF OUT-GRADES? LIST SPECIFICS<br>
+</font><font color="#800000">Such evidence can especially be found in D of P
+Interviews or in flying rudiments.<br>
+Repeated complaints or difficulties concerning the subject matter of a Grade
+would&nbsp;<br>
+indicate that. Also did the Grade and the Cognitions look like described in <a href="03CS_doing.htm#Flattening Grades">&quot;What
+the C/S is Doing -&nbsp;Flattening Grades and RD's.&quot;</a></font><font color="#0000FF">
+<br>&nbsp;
+<br><b><u>FIXATED PURPOSE RUNDOWN</u></b>
+<br>&nbsp;
+<br>EACH FORM DONE - WHEN? EP?<br>
+</font><font color="#800000"><a href="../class4/05FPRD_more.htm#EP of an FPRD">
+EP of a Single FPRD Form.</a></font><font color="#0000FF">
+<br>&nbsp;
+<br>WAS PC SET UP FOR FPRD PER <a href="42fesfprd.htm"> FPRD
+CHECKLIST</a>?<br>
+ </font><font color="#800000">
+Set up per: <a href="42fesfprd.htm">FPRD Checklist</a>, and <a href="21cs_gr4.htm#Fixated Purpose RD">C/Sing
+FPRD</a>.</font><font color="#0000FF">
+<br>&nbsp;
+<br>DID PC COMPLETE FPRD PGM? WHEN?
+<br>&nbsp;
+<br>EP OF PROGRAM?<br>
+References: </font><font color="#800000"><a href="../class4/05FPRD_more.htm#EP of an FPRD">&quot;What
+the C/S is Doing - Flattening Grades and RD's.&quot;<br>
+</a><a href="../class4/05FPRD_more.htm#EP of FPRDpgm">EP of FPRD Program</a></font><font color="#0000FF">
+<br><br>
+<b>
+<br><u>ENGRAM CLEARING/ENGRAM RUNNING<br>
+</u></b>
+<br>(Note: This is filled out fully regardless of case level of
+pc.)
+<br>&nbsp;
+<br>HAS PC HAD A COMPLETE BASIC DEF'S FOR ENGRAM RUNNING?
+<br><a href="../appendix/01defs_engrams.htm">This should include all words of R3RA
+procedure, L3RH and Basic definitions. (Link).</a><br>
+&nbsp;
+<br>ENGRAMS WERE RUN:
+<br>SINGLE FLOW ______ TRIPLE FLOW ______ QUAD FLOW______<br>
+</font><font color="#800000">('Single Flow' would include any Engram running,
+1950 Style.<br>
+Triple flows were only done in the 1970s).</font><font color="#0000FF">
+<br>&nbsp;
+<br>ARE THERE UNRUN FLOWS OR UNHANDLED BOGGED FLOWS?<br>
+</font><font color="#800000">Non EP'ed or bogged flows would each have to be
+handled with orient pc to<br>
+Chain/incident/flow/session and L3RH done on it. Also <a href="cs_engr.htm#RehabEngrams">Verify
+Erasure (&quot;Rehab&quot;</a>) can be used on Chains which apparently erased, but evidence is not entirely convincing.<br>
+(Such as R3RA done over unhandled drugs).</font><font color="#0000FF">
+<br>&nbsp;
+<br><a href="../class5/08drd_st5.htm">ENGRAM DRUG RD</a> WAS RUN TO FULL EP? WHEN?
+<br>&nbsp;
+<br>ANY UNRUN NO-INTEREST ITEMS ON DRD?<br>
+</font><font color="#800000">If auditor checked Pc Interest on drugs this has to
+be corrected. <a href="../class5/Assess_addition.htm#No Interest drugs">(Link)</a>.<br>
+All reading drug Running Items need to be run.</font><font color="#0000FF">
+<br>&nbsp;
+<br>DRUG LIST F/Ned? WHEN?<br>
+</font><font color="#800000">That's the technical EP of Engram Drug RD.</font><font color="#0000FF">
+<br>&nbsp;
+<br><a href="../class4pro/eoe_drug_rdcl_print.htm">END OF ENDLESS DRUG RD</a> REPAIR LIST DONE? WHEN?<br>
+</font><font color="#800000">This is an optional action; done if Drug RD's were
+messy.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ANY ENGRAM CLEARING RUNDOWNS DONE?<br>
+</font><font color="#800000">This includes Pc <a href="../class5/engrcl_pgm.htm">Basic
+Program RDs</a>, <a href="../class4pro/health_assists.htm">R3RA Assists</a>, <a href="../class5/10remedies.htm">R3RA
+Remedies</a>, <a href="../class4pro/gf40ex_print.htm">GF 40 items handled with
+R3RA,</a> <a href="../class4/22servcompwr3ra_print.htm">Service Comp w/ R3RA</a>, <a href="../class4pro/07PTS_RD.htm">PTS
+RD w/R3RA</a>, <a href="../class4pro/10e_e_int1.htm">Int RD w/R3RA.
+<br></a></font><font color="#0000FF">
+<br>WHICH ONE(S)?
+<br>&nbsp;&nbsp;
+<br>ANY BOGGED OR INCOMPLETE ENGRAM RDs?<br>
+</font><font color="#800000">Chains will have to be repaired one by one. Then
+the RD completed.</font><font color="#0000FF">
+<br>&nbsp;
+<br>CAN RUN R3RA EASILY?
+<br>&nbsp;
+<br>CAN FIND, RUN AND ERASE ENGRAMS?<br>
+</font><font color="#800000">An Engram contains injury/unconsciousness.&nbsp;</font><font color="#0000FF">&nbsp;<a href="../class5/engrmrun_add.htm">
+TA Action on running, Postulate coming off.</a>
+<br>&nbsp;
+<br>CAN RUN WHOLE TRACK?<br>
+</font><font color="#800000">If not; these are <a href="../class5/10remedies.htm#PL Remedies">the
+Remedies</a></font><font color="#0000FF">
+<br>&nbsp;
+<br>
+<br><b><a href="40cs_troubleshooter.htm#FURTHER CASE DATA">JUMP TO&nbsp;
+&quot;FURTHER CASE DATA&quot;</a></b></font></font></p>
+
+<hr>
+<p><font color="#0000FF" face="Abadi MT Condensed Light">This section not commented - does not apply to Grade
+0-5 pc's.</font></p>
+
+<p><font color="#0000FF" face="Abadi MT Condensed Light">&nbsp;ANY R/Ses OR EVIL PURPS FOUND WHICH WERE NOT PREVIOUSLY
+CULLED AND RUN?
+<br>&nbsp;
+<br>CLEAR DATA
+<br>&nbsp;
+<br>DID CLEARING COURSE AND ACHIEVED FULL EP?
+<br>&nbsp;
+<br>WENT CLEAR ON ENGRAM CLEARING?
+<br>&nbsp;
+<br><b>CLEAR CERTAINTY RUNDOWN:</b>
+<br>&nbsp;
+<br>HAS CASE HAD A STANDARD CLEAR INTENSIVE? WHEN?
+<br>&nbsp;
+<br>WAS CASE PROPERLY SET UP FOR CLEAR INTENSIVE?
+<br>&nbsp;
+<br>IF HASN'T HAD CLEAR INTENSIVE, HAS HAD A SOME TYPE OF CLEAR CHECK? WHEN?
+<br>&nbsp;
+<br>HAS HAD PROPER EVIDENCES OF CLEAR?
+<br>&nbsp;
+<br>WHERE IN FOLDER?
+<br>&nbsp;
+<br>HAD FULL EP OF REHABILITATION OF CLEAR? WHEN?
+<br>&nbsp;
+<br>ANY EVIDENCE OF CLEAR OUTNESS?
+<br>&nbsp;
+<br>ANY CLEAR OUTNESS FULLY HANDLED?
+<br>&nbsp;
+<br>PC MANIFESTING NEED FOR A CLEAR INTENSIVE?
+<br>&nbsp;
+<br>IF A CLEAR INTENSIVE DETERMINED PC NOT CLEAR, IS PC FULLY SATISFIED
+WITH THIS AND NO ATTENTION ON WHETHER CLEAR OR NOT?
+<br>
+<br>HAS PC FALSELY ATTESTED TO CLEAR?
+<br>&nbsp;&nbsp;
+<br>IF YES, HAVE CERTIFICATES FOR THESE BEEN CANCELLED?
+<br>&nbsp;
+<br>HAS PC BEEN ASSERTING THAT HE HAS ALWAYS BEEN CLEAR?
+<br>&nbsp;
+<br>
+<br>SUNSHINE RUNDOWN
+<br>&nbsp;
+<br>HAS PC DONE THE SUNSHINE RUNDOWN TO EP?
+<br>&nbsp;
+<br>SOLO AUDITOR TRAINING
+<br>&nbsp;
+<br>HAS THE SOLO AUDITOR COURSE PART ONE BEEN DONE?
+<br>&nbsp;
+<br>HAS THE SOLO AUDITOR COURSE PART TWO BEEN DONE?
+<br>&nbsp;
+<br><b>OT PREPARATION</b>
+<br>&nbsp;
+<br>C/S 53 EXP GF 40
+<br>&nbsp;
+<br>OTHER ACTIONS DONE AS PART OF OT PREPS:
+<br>&nbsp;
+<br>OT ELIGIBILITY
+<br>&nbsp;
+<br>DOES PC HAVE A VALID "ELIGIBLE FOR OT LEVELS" CHIT?
+<br>&nbsp;
+<br>
+<br>NOTE ANY OTHER MAJOR RUNDOWNS PC MAY HAVE HAD, AND WHETHER OR
+NOT THESE WERE TAKEN TO FULL EP (HRD, WORD CLEARING (INCL. M1), ETC.):
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>NOTE WITH FULL DETAILS ANY QUICKIED AND/OR FALSELY DECLARED
+RD OR LEVEL:
+<br>&nbsp;
+<br></font></p>
+
+<hr>
+<p><font face="Abadi MT Condensed Light"><font color="#0000FF">&nbsp;
+<br><b><a name="FURTHER CASE DATA">FURTHER CASE DATA</a></b>
+<br></font><font color="#800000">Pc complaints of
+any of the below can especially be found in D of P Interviews, in flying
+rudiments or under &quot;Anything you want to say or ask?&quot; at the end of
+each session. Sometimes in Exam Reports. Repeated complaints or difficulties on
+a point would indicate that. The best reference for the pc complaints listed and
+how to handle is <a href="../class4pro/gf40ex_print.htm">Green Form 40X.<br>
+</a>Other Repair Lists may apply to specific complaints.</font></font></p>
+
+<p><font face="Abadi MT Condensed Light"><font color="#0000FF">DOES PC GET TA ACTION? HOW MUCH PER HOUR?<br>
+Reference: <a href="03CS_doing.htm">&quot;What the C/S is Doing&quot;</a>
+<br>&nbsp;
+<br>IF PC DOES NOT GET TA ACTION IN PT, HAS ANYTHING PRODUCED TA
+IN THE PAST?<br>
+Reference: <a href="03CS_doing.htm">&quot;What the C/S is Doing&quot;</a>
+<br>&nbsp;
+<br>WHAT?
+<br>&nbsp;
+<br>WHEN WAS LAST TIME TA ACTION WAS GOTTEN?<br>
+Reference: <a href="03CS_doing.htm">&quot;What the C/S is Doing&quot;</a>
+<br>&nbsp;
+<br>MAKES CASE GAIN?<br>
+Reference: <a href="03CS_doing.htm">&quot;What the C/S is Doing&quot;</a>
+<br>&nbsp;
+<br>COMPLAINS OF NO GAIN?<br>
+Reference: <a href="../class4pro/gf40ex_print.htm">Green Form 40x<br>
+</a>and <a href="../../sub1/class0/part2/27aud_rights.htm">&quot;Auditors Rights&quot;</a>
+<br>&nbsp;
+<br>IS PC COMPLAINING ABOUT AUDITING?<br>
+</font><font color="#800000">Pc needs Repair Program.</font><font color="#0000FF"><br>
+<br>SOMETHING PC FEELS HASN'T BEEN HANDLED?<br>
+</font><font color="#800000">Pc needs Repair Program. Physical problems best
+handled on Engram Clearing.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ANY CHRONIC SOMATICS?<br>
+</font><font color="#800000">Pc needs Engram Clearing.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ANY RECURRING PHYSICAL PROBLEMS?<br>
+</font><font color="#800000">Pc needs Engram Clearing.</font><font color="#0000FF">
+<br>&nbsp;
+<br>IS PC DISSATISFIED WITH ANY LEVEL?<br>
+</font><font color="#800000">Pc needs Repair and Advance Program.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ANY RECURRING ITEMS, TERMINALS OR CONDITIONS?<br>
+</font><font color="#800000">Pc needs Repair Program, possibly Physical universe
+PTS handling.<br>
+Look into if FPRD is needed on the area of complaint.</font><font color="#0000FF">
+<br>&nbsp;
+<br>ANY UNCHANGING CHARACTERISTIC?<br>
+</font><font color="#800000">Look into if FPRD is needed on the area of
+complaint.</font><font color="#0000FF">
+<br>&nbsp;
+<br>HIDDEN STANDARD?<br>
+</font><font color="#800000">Basic data on <a href="../../sub1/class1/problems_theory.htm">Grade
+1</a>. Also, look into if FPRD is needed.</font><font color="#0000FF">
+<br>&nbsp;
+<br>EARLIER PRACTICES?<br>
+</font><font color="#800000">Handled with GF 40 and with Engram Clearing RD's.</font><font color="#0000FF">
+<br>&nbsp;
+<br>HAD <a href="../class4pro/gf40ex_print.htm"> EXP GF 40</a>? WHEN?<br>
+<br>
+TO F/Ning List?
+<br>&nbsp;
+<br>WHAT ITEMS HANDLED?
+<br>&nbsp;
+<br>IF PC HAD LX LISTS HANDLED, WERE THEY TAKEN TO THEIR EP?
+<br></font><font color="#800000">These are <a href="../class4pro/lx_3lists.htm"> &quot;Out of Valence&quot;
+lists</a>,
+part of GF40X.<br>
+&nbsp;<b>EP:</b> &quot;We have found that a person who is out of valence will experience a remarkable
+valence shift if he is run on enough items, when run on the LX1, LX2 and LX3
+lists (and 220H if needed). In one fashion or another he will comment on this in session.
+When this happens, it is the end phenomena of Out of Valence processes (the LX
+items and 220H). It is always attained if enough items are run. Quite ordinary cases are out of valence. If their folder gets
+too fat you can assume they are out of valence. Perverts, suppressives and critical, snide, ruthless, arrogant or contemptuous
+personalities are always out of valence. A person who is in treason on the 1st dynamic is always out
+of valence. The formula for Treason is &quot;Find out who you really are&quot;. So it can be used whether GF40, Out of Valence, reads or not. If the folder is
+fat, you play safe and assess and run LX items until the person has the Valence
+cognition. Without being coached, a person who is out of valence always
+has the cognition if he is run on enough items and 220H.&quot;
+</font></font></p>
+
+<p><font face="Abadi MT Condensed Light"><font color="#0000FF">
+<br>WHEN?
+<br>&nbsp;
+<br>DOES PC HAVE FREQUENT OUT-RUDS?<br>
+</font><font color="#800000">Recurring out ruds are best handled with
+confessional auditing.&nbsp;<br>
+Look into if FPRD is needed on the area of complaint.</font><font color="#0000FF">
+<br>&nbsp;
+<br>WHAT TERMINALS ARE INVOLVED?
+<br>&nbsp;</font><font color="#800000">This would determine what confessional
+auditing form to use. Tailor made Confessional can be written up.</font><font color="#0000FF">
+<br>&nbsp;
+<br>HAS PC <a href="../class4/02serv_comp_theory.htm#R/S">ROCK SLAMMED</a>?<br>
+<br>
+GIVE DETAILS:
+<br>&nbsp;
+<br>HAS PC R/Sed ON SUBJECTS CONNECTED TO SCN (LIST 1)?
+<br>&nbsp;
+<br>WERE ALL MECHANICAL FACTORS CHECKED AT TIME OF REPORTED R/S(es)?<br>
+See: <a href="../../sub1/class0/part2/23meter6.htm#Rings Causing">Rings Causing R/Ses</a>
+<br>&nbsp;
+<br>&nbsp;HAVE R/Ses BEEN FULLY HANDLED (and if so by what means)?
+<br><a href="../class4/04_fprdtheory.htm">&nbsp;Such as FPRD</a><br>
+<br>TA IN NORMAL RANGE?
+<br>&nbsp;
+<br>HAS HIGH TA? HAS LOW TA?
+<br>&nbsp;
+<br>HAS HAD FALSE TA HANDLING? WHAT?<br>
+Typically <a href="../../sub1/class0/part2/22fals_ta.htm">False TA Check List
+<br>&nbsp;</a>
+<br>DID IT HANDLE TA PROBLEMS?
+<br>&nbsp;
+<br>HAS HAD C/S 53 TO F/Ning LIST? WHEN?<br>
+<a href="../class3/08_cl_use.htm#C/S 53">CS 53 Data</a>,&nbsp;&nbsp; <a href="../class3/08_cl_use.htm#C/S 53 to F/Ning">CS
+53 to F/Ning List</a>
+<br>&nbsp;
+<br>DID C/S 53 HANDLE TA PROBLEMS/CASE OUTNESSES?
+<br>&nbsp;
+<br>HAS PC HAD C/S 37R?<br>
+</font><font color="#800000">This is a handling of Flows and Overruns to handle
+high TA. Not part of ST as CS 53<br>
+handles it just fine. The reference for it is of course CS Ser 37R.</font><font color="#0000FF">
+<br>&nbsp;
+<br>HAS PC HAD C/S SERIES 99RB?<br>
+</font><font color="#800000">Has to do with F/N and TA position and valid F/Ns
+not indicated. Applies really only to pc's audited before 1976. Not part of ST.
+The basic data are however covered <a href="../../sub1/class0/part2/22fals_ta.htm#Odd Practices">here.</a></font><font color="#0000FF">
+<br>&nbsp;
+<br>HAS PC F/Ned WHAT HE WAS ASKED? (C/S SERIES 89)?<br>
+</font><font color="#800000"><font SIZE="3">&quot;C/Ses can also Q and A. They
+simply handle whatever the pc originates to the Examiner or Auditor, over and
+over and on and on.</font> <font SIZE="3">The result is:</font> <font SIZE="3">A.
+Incomplete Programs.</font> <font SIZE="3">B. Tripled or quadrupled C/S effort
+as the case never seems to get solved.</font> <font SIZE="3">C. Loads of repair
+programs.</font> <font SIZE="3">Yet a C/S who does it will never look for it as
+THE primary error being committed.</font> </font><font color="#800000">The
+remedy is to have the C/S do an Anti-Q and A program.&quot; In ST it is covered
+in <a href="03CS_doing.htm#Handling Masses">&quot;What The CS is Doing -
+Handling Masses&quot;.</a></font></font></p>
+
+<p align="left"><font face="Abadi MT Condensed Light"><font color="#0000FF">DOES PC HAVE BPC ON PREPARED LISTS?<br>
+</font><font color="#800000">Handled with Repair, especially <a href="../class4pro/rcl_print.htm">Repair
+Correction List.</a></font><font color="#0000FF">
+<br>&nbsp;
+<br>DOES PC COMPLAIN OF OVERREPAIR?<br>
+</font><font color="#800000">Go gently, but is handled with spot on Repair, especially
+<a href="../class4pro/rcl_print.htm">Repair Correction List.</a></font><font color="#0000FF">
+<br>&nbsp;
+<br>IF SO, HAS PC HAD REPAIR CORRECTION LIST?<br>
+TO GOOD RESULT?
+<br>&nbsp;
+<br>CAN GO BACKTRACK EASILY?</font><font color="#800000"><br>
+This can happen even on flying Ruds. Most common on Confessional Auditing and
+Engram Running.</font><font color="#0000FF">
+<br>&nbsp;
+<br>HAS HAD <a name="PAST TRACK"> PAST TRACK</a> REMEDIES?<br>
+</font><font color="#800000">There is a Remedy on Engram Clearing. Before that, Prep-checks can be done on related subjects, such as:<br>
+Past Lives, whole Track, One life Only, Body Death,&nbsp; Better to forget,
+Violent Death, Violent Incidents, Space Opera, Life in Space, Funerals, Going to
+Heaven, Going to Hell, Lost
+possessions, Lost Beingness, Being a Famous Character in History. (Not all
+subjects need to be used; others can be found. See <a href="../class5/10remedies.htm#PAST LIFE REM">&quot;Past
+Life Remedies&quot;</a>).</font><font color="#0000FF">
+<br>&nbsp;
+<br>CAN FIND AND RUN FLOW 2's (OVERTS)?<br>
+</font><font color="#800000">Can call for &quot;No overts Remedy&quot;, see just
+below.
+<br>&nbsp;</font><font color="#0000FF">
+<br>DOES PC RESPOND TO CONFESSIONAL TECH?<br>
+</font><font color="#800000">If not, properly above pc's Reality. Go more gently
+on pc.</font><font color="#0000FF"><br>
+<br>&nbsp;GETS OFF O/Ws?
+<br>&nbsp;
+<br>HAS HAD "NO OVERTS" REMEDIES?<br>
+</font><font color="#800000">An undercut to Confessionals is the &quot;<a href="../class4/hrd/01_hrdmain.htm">Way
+to Happiness&quot; auditing</a>. Also a <a href="../../sub1/class2/09confestips.htm#no overts">remedy is
+included in ST 2.</a></font><font color="#0000FF"><br>
+<br>IF PC HAS HAD "NO OVERTS" REMEDIES, DID IT RESOLVE THE
+CONDITION?<br>
+<br>&nbsp;
+<br>ANY EVIDENCE OF QUICKIE LEVELS?<br>
+</font><font color="#800000">Sums up data collected above.</font><font color="#0000FF">
+<br>&nbsp;
+<br>IS PC A HEAVILY CHARGED CASE WHO F/Ns EASILY BUT RUNS LITTLE?
+(If yes, give details)<br>
+</font><font color="#800000">
+Candidate for Repairs, such as Life Repair. See also <a href="03CS_doing.htm#Use of Charts">&quot;What
+the C/S is Doing - Charts.&quot;</a>
+</font><font color="#0000FF">
+<br>&nbsp;
+<br>DOES PC ASSERT UNREAL OR FALSE CASE STATES?<br>
+References: <a href="../class4pro/gf40ex_print.htm">GF 40X</a>, <a href="../../sub1/class0/part1/09scales.htm#EFFECT scale">Effect
+Scale</a>
+<br>&nbsp;
+<br>ANY MAJOR ACTIONS RUN TWICE?<br>
+</font><font color="#800000">Has to be sorted out, especially if due to
+oversight. CS 53, Section F states: Clean up any protest and inval and rehab to F/N.</font><font color="#0000FF">
+<br>&nbsp;
+<br>IS PC IN THE MIDDLE OF ANY MAJOR ACTION(S)?<br>
+</font><font color="#800000">
+Has to be completed first of all. Reference: <a href="32csrepair.htm">Writing
+a Repair Pgm.</a>
+</font><font color="#0000FF">
+<br>&nbsp;
+<br>HAVE ANY MAJOR ACTIONS BEEN LEFT INCOMPLETE OR NOT TAKEN TO
+FULL EP?<br>
+</font><font color="#800000">
+Has to be completed first of all. Reference: <a href="32csrepair.htm">Writing
+a Repair Pgm</a>. Also <a href="33cs_advpgm.htm">Advance Pgm's.</a>
+<br>&nbsp;</font><font color="#0000FF">
+<br>IS PC READING HEAVILY ON PAST GRADES OR ACTIONS OR THEIR
+SUBJECT MATTER?<br>
+References: <a href="../class4pro/gf40ex_print.htm#Grades Out">GF 40X, Section N</a>,
+Also <a href="33cs_advpgm.htm">Advance Pgm's.</a>
+<br>&nbsp;
+<br>ANY POINTS WHERE PC WAS DOING REALLY WELL AND THEN BOGGED?<br>
+</font><font color="#800000">Find out what happened just prior to that in
+auditing or life and do Repair Pgm.&nbsp; Reference: <a href="32csrepair.htm">Writing
+a Repair Pgm</a>.</font><font color="#0000FF">
+<br>&nbsp;
+<br>WAS THIS HANDLED?
+<br>&nbsp;
+<br>IS PC CURRENTLY DOING WELL WITH NO COMPLAINTS?<br>
+</font><font color="#800000">If so and no incomplete RDs, move pc up the Grades.</font><font color="#0000FF">
+<br><br>
+ADDITIONAL COMMENTS
+<br>&nbsp;
+<br>HAS THE HANDLING COLUMN OF THE FES BEEN UPDATED TO PT?</font></font></p>
+
+<p align="left">&nbsp;</p>
+
+<div align="center">
+  <center>
+  <table border="0" cellpadding="2" width="30%">
+    <tr>
+      <td width="25%">
+        <p align="center"><font face="Ottawa"><a href="33cs_advpgm.htm"><img border="0" src="../../sub3/nav_prev.gif" width="27" height="27"></a></font></td>
+      <td width="25%">
+        <p align="center"><a href="../../appendix_a/99gloss_frame.htm"><font face="Ottawa"><img border="0" src="../../sub3/nav_gloss.gif" width="27" height="27"></font></a></td>
+      <td width="25%">
+        <p align="center"><font face="Ottawa"><a href="../../sub1/class0/part1/sitemap.htm"><img border="0" src="../../sub3/nav_main.gif" width="27" height="27"></a></font></td>
+      <td width="25%">
+        <p align="center"><font face="Ottawa"><a href="../../sub1/class0/part1/sitemap.htm"><img border="0" src="../../sub3/nav_next.gif" width="27" height="27"></a></font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<font FACE="Times New Roman">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#FFDB48">
+  <tr>
+    <td width="7%" height="50" valign="middle" rowspan="2" bgcolor="#FFFFFF" align="center">
+      <p align="center"><font FACE="Times New Roman"><b><a href="../../sub1/class0/part1/sitemap.htm"><img border="0" src="../../images_ah/clearbird_transp.gif" width="40" height="45"></a>
+      </b>
+      </font></td>
+    <td width="193%" height="25" valign="middle" bgcolor="#DFFFDF">
+      <p align="center"><font face="Arial" size="3"><a name="end"></a><a href="../../index.htm" target="_top">Home</a>&nbsp;
+      <a href="../../FrameSearch.html" target="_top">Search</a> <a href="../../sub1/class0/part1/sitemap.htm#Level 0">Level
+      0</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#Level1">Level 1</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#Level2">Level
+      2</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#Level3">Level 3</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#Level4">Level
+      4</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#Level4P">Level 4Pro</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#st5">Level
+      5</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#CS">C/Sing</a>&nbsp; <a href="../../sub1/class0/part1/sitemap.htm#solo">Solo</a></font></td>
+  </tr>
+  <tr>
+    <td width="193%" height="25" valign="middle">
+      <p align="center"><font face="Arial Narrow" size="2">
+      | <a href="../../appendix_a/99gloss_frame.htm" target="_top">Tech
+      terms</a> | <a href="../../appendix_a/scales.htm">Scales</a> | <a href="../appendix/00axiom2.htm">Axioms</a>
+      | <a href="../../appendix_a/prcs_index.htm#Drills">Drills</a> | <a href="../../appendix_a/checksheet_index.htm">Checksheets</a>
+      | <a href="../../appendix_a/prcs_index.htm#Processes">Processes</a>
+      | <a href="../../appendix_a/c_lists.htm">Prep. lists</a> | <a href="../appendix/04cs_glossary.htm#C/S course.">C/S
+      terms</a> | <a href="40cs_troubleshooter.htm">C/S
+      tool</a> | <a href="../appendix/58grade_chart.htm">Grades</a> |
+      <a href="../appendix/cramm.htm">Cramm</a> | <a href="../appendix/points.htm">Points</a>
+      | <a href="../appendix/00ktw.htm">KTW</a> | <a href="../../appendix_a/online_handbooks.htm">Online</a>
+      |</font></td>
+  </tr>
+</table>
+</font>
+<div align="center">
+  <center>
+  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <td width="7%">
+        <p align="center"><a href="#top"><font face="Arial" size="1">to top</font></a></td>
+      <td width="93%">
+        <p align="center"><font face="Arial" size="1"><a href="../appendix/90clearbird.htm">© Clearbird
+        Publishing, 2003, 2004</a> | <a href="../../appendix_a/91joseagull.htm">Jo
+        Seagull</a> | <a href="../../sub1/class0/part1/tell_friend.htm">Tell friend</a> |</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+
+</body>
+
+</html>
